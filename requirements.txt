@@ -25,3 +25,4 @@
 
 snowflake-snowpark-python
 streamlit
+requests
