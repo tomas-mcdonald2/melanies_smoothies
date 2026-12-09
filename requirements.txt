@@ -6,18 +6,22 @@
 # External Access Integrations: (https://docs.snowflake.com/en/developer-guide/streamlit/additional-features#external-network-access-in-sis)
 # If a package repository server is not reachable and the pyproject.toml file has not been modified, the app will fall back to the default version of the Streamlit library.
 
-[project]
-name = "streamlit-app"
-requires-python = "~=3.11.0"
-version = "0.0.1"
-description = ""
-dependencies = [
-    "streamlit[snowflake]"
-]
+#[project]
+#name = "streamlit-app"
+#requires-python = "~=3.11.0"
+#version = "0.0.1"
+#description = ""
+#dependencies = [
+ #   "streamlit[snowflake]"
+#]
 
-[tool.uv]
-constraint-dependencies = ["numba>=0.56.0"]
-exclude-newer = "7 days"
+#[tool.uv]
+#constraint-dependencies = ["numba>=0.56.0"]
+#exclude-newer = "7 days"
 
-[tool.uv.exclude-newer-package]
-streamlit = false
+#[tool.uv.exclude-newer-package]
+#streamlit = false
+
+
+snowflake-snowpark-python
+streamlit
